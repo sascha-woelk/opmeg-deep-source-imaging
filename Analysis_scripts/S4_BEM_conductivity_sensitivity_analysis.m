@@ -1,5 +1,5 @@
 %% BEM skull-conductivity sensitivity -- whole-head triaxial array
-% Run AFTER MAIN_compare_forward_models_NEW.m (do not clear workspace).
+% Run AFTER S1_Main_analysis_script.m (do not clear workspace).
 %
 % Reference: existing HBF BEM lead fields at skull conductivity 0.008 S/m.
 % Tests: skull conductivities 0.004 and 0.020 S/m (same BEM geometry).

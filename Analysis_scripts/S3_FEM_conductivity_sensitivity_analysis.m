@@ -1,5 +1,5 @@
 %% FEM test-conductivity sensitivity -- whole-head triaxial array
-% Run AFTER MAIN_compare_forward_models_NEW.m (do not clear workspace).
+% Run AFTER S1_Main_analysis_script.m (do not clear workspace).
 %
 % Precomputed DUNEuro solutions in femDir (e.g. for the eyes):
 %   fem_outputs_eyes_1_79.mat  -- reference (1.79 S/m)
