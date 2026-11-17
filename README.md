@@ -15,3 +15,9 @@ The analyses examine:
 ## Code availability
 
 The repository contains MATLAB analysis scripts and supporting functions. Large head-model datasets and third-party atlas resources are excluded and will be documented separately.
+
+## External MATLAB dependency: `point2trimesh`
+
+`Analysis_scripts/1_Main_analysis_script.m` uses `point2trimesh`, a third-party MATLAB function by **Daniel Frisch** (*Distance Between Point and Triangulated Surface*, version 1.0.0). It is **not included** in this repository or covered by this repository's GPL-3.0 licence.
+
+Obtain the function directly from [MATLAB File Exchange, submission 52882](https://www.mathworks.com/matlabcentral/fileexchange/52882-point2trimesh-distance-between-point-and-triangulated-surface) and place `point2trimesh.m` in the local `Functions/` folder before running the main analysis. That path is excluded by `.gitignore`. Users should review the original author's licence terms before reuse or redistribution.

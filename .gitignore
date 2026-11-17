@@ -11,6 +11,9 @@
 /BEM/
 /Atlases/
 
+# Third-party MATLAB functions installed locally
+/Functions/point2trimesh.m
+
 # macOS files
 .DS_Store
 
