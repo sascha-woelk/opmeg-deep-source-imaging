@@ -1,0 +1,20 @@
+# Manuscript and internal documents
+/Manuscript/
+/Notes - General points.docx
+
+# Backups and archived scripts
+/Archive/
+
+# Large model/atlas data
+/NY_Head/
+/FEM/
+/BEM/
+/Atlases/
+
+# macOS files
+.DS_Store
+
+# MATLAB temporary files
+*.asv
+*.m~
+*.autosave
