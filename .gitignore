@@ -21,3 +21,6 @@
 *.asv
 *.m~
 *.autosave
+
+# MRI files
+opm_subcortical_MRIs.zip
